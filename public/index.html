@@ -1,0 +1,422 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteFix Computer Solutions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #155eef;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #dbeafe;
+        }
+
+        /* HERO */
+        .hero {
+            background: #eaf1ff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #155eef;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #155eef;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #1049bd;
+        }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #155eef;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        /* ABOUT */
+        .about p {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* SERVICES */
+        .services-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #155eef;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #eaf1ff;
+        }
+
+        form {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #155eef;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1049bd;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        #status {
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #12346b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 40px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>ByteFix</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+        <h1>Technology Made Simple</h1>
+
+        <p>
+            Your trusted partner for computer repair
+            and IT solutions.
+        </p>
+
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About ByteFix</h2>
+
+        <p>
+            ByteFix Computer Solutions provides reliable
+            computer repair, technical support, and IT services.
+            Our goal is to provide simple and effective
+            technology solutions for everyone.
+        </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+            <div class="card">
+                <h3>Computer Repair</h3>
+                <p>
+                    Hardware and software troubleshooting
+                    for computers and laptops.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>IT Support</h3>
+                <p>
+                    Technical assistance and computer
+                    maintenance services.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>
+                    Network installation and
+                    internet connection setup.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Send us a message. We are happy to help!</p>
+
+        <br>
+
+        <form id="contactForm">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="phone">Contact Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your number"
+                required
+            >
+
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                placeholder="Write your message"
+                required
+            ></textarea>
+
+            <button type="submit" id="submitBtn">
+                Send Message
+            </button>
+
+            <p id="status"></p>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 ByteFix Computer Solutions.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- FIREBASE CONNECTION -->
+    <script type="module">
+
+        import { initializeApp } from
+        "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+
+        import {
+            getDatabase,
+            ref,
+            push,
+            set
+        } from
+        "https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js";
+
+        // FIREBASE CONFIGURATION
+        const firebaseConfig = {
+            apiKey: "AIzaSyAiDolJDIlCmKVJURXWeHOpmJmsWOkbqvg",
+            authDomain: "bitefixweb2.firebaseapp.com",
+            databaseURL: "https://bitefixweb2-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "bitefixweb2",
+            storageBucket: "bitefixweb2.firebasestorage.app",
+            messagingSenderId: "496590509438",
+            appId: "1:496590509438:web:8ae1c153517497b2ea0f2f",
+            measurementId: "G-EWZEXBPP2N"
+        };
+
+        // INITIALIZE FIREBASE
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+
+        // GET FORM ELEMENTS
+        const contactForm = document.getElementById("contactForm");
+        const status = document.getElementById("status");
+        const submitBtn = document.getElementById("submitBtn");
+
+        // SUBMIT CONTACT FORM
+        contactForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            submitBtn.disabled = true;
+            status.textContent = "Sending message...";
+
+            // GET USER INPUT
+            const contact = {
+                fullName: document.getElementById("name").value.trim(),
+                email: document.getElementById("email").value.trim(),
+                phone: document.getElementById("phone").value.trim(),
+                message: document.getElementById("message").value.trim(),
+                createdAt: new Date().toISOString()
+            };
+
+            try {
+
+                // CREATE DATABASE REFERENCE
+                const contactRef = push(ref(database, "contacts"));
+
+                // SAVE DATA
+                await set(contactRef, contact);
+
+                status.textContent = "Message sent successfully!";
+                status.style.color = "green";
+
+                // CLEAR FORM
+                contactForm.reset();
+
+            } catch (error) {
+
+                console.error("Firebase Error:", error);
+
+                status.textContent =
+                    "Failed to send message: " + error.message;
+
+                status.style.color = "red";
+
+            } finally {
+
+                submitBtn.disabled = false;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
+```
